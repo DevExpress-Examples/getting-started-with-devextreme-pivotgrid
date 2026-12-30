@@ -1,18 +1,17 @@
-import { Component, ChangeDetectionStrategy } from '@angular/core';
+import { Component } from '@angular/core';
 import { exportPivotGrid } from 'devextreme/excel_exporter';
 import { Workbook } from 'devextreme-exceljs-fork';
 import { saveAs } from 'file-saver';
 import { AdventureWorksService } from './adventureworks.service';
 import type { PivotGridDataSource } from './app.types';
 
-import { DxPivotGridModule } from 'devextreme-angular/ui/pivot-grid';
+import { DxPivotGridModule } from 'devextreme-angular';
 
 @Component({
     selector: 'app-root',
     imports: [DxPivotGridModule],
     templateUrl: './app.component.html',
     styleUrls: ['./app.component.scss'],
-    changeDetection: ChangeDetectionStrategy.Eager,
     providers: [AdventureWorksService],
 })
 export class AppComponent {
