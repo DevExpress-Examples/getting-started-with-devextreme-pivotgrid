@@ -6,6 +6,6 @@ import Content from '../PivotGridContent.vue';
 describe('Content', () => {
   it('renders properly', () => {
     const wrapper = mount(Content);
-    expect(wrapper.text()).toContain('PivotGrid');
+    expect(wrapper.find('.dx-widget').exists()).toBe(true);
   });
 });
